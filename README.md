@@ -8,7 +8,7 @@ Abra `index.html` em um servidor estático (por exemplo, `python3 -m http.server
 
 ## Jogar
 
-Escolha um título de NES, Super Nintendo, Game Boy, Game Boy Color, Game Boy Advance ou Nintendo 64 e selecione uma ROM que você tenha direito de usar. O emulador [EmulatorJS](https://emulatorjs.org/) é carregado pela CDN quando um arquivo é escolhido. A ROM fica na sessão local do navegador; o site não faz upload. Favoritos e indicação de jogos adicionados ficam no `localStorage` do dispositivo. É necessário selecionar o arquivo novamente em uma nova sessão. Recursos de salvamento dependem do EmulatorJS e do navegador.
+Escolha um título de NES, Super Nintendo, Game Boy, Game Boy Color, Game Boy Advance ou Nintendo 64 e selecione uma ROM que você tenha direito de usar. O emulador [EmulatorJS](https://emulatorjs.org/) e seus núcleos são servidos localmente a partir de `vendor/emulatorjs/`. A ROM fica na sessão local do navegador; o site não faz upload. Favoritos e indicação de jogos adicionados ficam no `localStorage` do dispositivo. É necessário selecionar o arquivo novamente em uma nova sessão. Recursos de salvamento dependem do EmulatorJS e do navegador.
 
 Os jogos de GameCube e Wii aparecem apenas como itens de catálogo, pois esta versão não oferece emulação desses consoles. Algumas ROMs podem exigir formatos ou ajustes adicionais do EmulatorJS.
 
@@ -21,3 +21,7 @@ Este projeto não é afiliado à Nintendo. The Legend of Zelda e os títulos dos
 ## Diagnóstico
 
 O botão **Testar player NES** usa `tests/diagnostic.nes`, um cartucho original gerado por `tests/make_demo.py`, sem áudio ou conteúdo de Zelda. Ele verifica o carregamento do emulador e deve mostrar um padrão de listras. Isso não testa a compatibilidade de todos os jogos.
+
+## Hospedagem
+
+A versão publicada usa o Sites em modo privado. O código fonte principal permanece neste repositório; os arquivos estáticos são copiados para a hospedagem privada.
