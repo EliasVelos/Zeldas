@@ -1,3 +1,10 @@
 server.log
 .npmcache/
 *.tgz
+
+# ROMs do usuário permanecem fora do repositório público
+*.nes
+*.sfc
+*.gbc
+*.zip
+!tests/diagnostic.nes

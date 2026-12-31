@@ -25,3 +25,7 @@ O botão **Testar player NES** usa `tests/diagnostic.nes`, um cartucho original 
 ## Hospedagem
 
 A versão publicada usa o Sites em modo privado. O código fonte principal permanece neste repositório; os arquivos estáticos são copiados para a hospedagem privada.
+
+## Biblioteca privada
+
+O site privado pode definir `window.HYRULE_ROM_PATHS` em um `roms.js` próprio e servir arquivos pela pasta `roms/`. Esses arquivos não devem ser colocados neste repositório público. Os itens assim configurados exibem **Jogar agora**; os demais continuam aceitando seleção local de arquivos.
