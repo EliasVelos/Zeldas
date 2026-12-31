@@ -1,6 +1,6 @@
 # Biblioteca de Jogos
 
-Biblioteca web independente dos jogos principais de **The Legend of Zelda** lançados de 1986 a 2006. Não inclui ROMs, BIOS, imagens oficiais ou áudio dos jogos.
+Biblioteca web independente com jogos de **Zelda**, **Final Fantasy**, **Resident Evil** e **Castlevania**. Não inclui ROMs, BIOS, imagens oficiais ou áudio dos jogos.
 
 ## Executar
 
@@ -14,9 +14,9 @@ Os jogos de GameCube e Wii aparecem apenas como itens de catálogo, pois esta ve
 
 ## Escopo
 
-A coleção lista as edições principais até 2006 e as versões distintas de Four Swords, A Link to the Past para GBA, Link’s Awakening DX e Twilight Princess em GameCube e Wii. Não inclui participações especiais, jogos licenciados fora da série principal ou versões posteriores.
+O catálogo original de Zelda cobre títulos até 2006. As demais séries aparecem conforme os arquivos fornecidos pelo usuário; o filtro por série ajuda a navegar pela coleção.
 
-Este projeto não é afiliado à Nintendo. The Legend of Zelda e os títulos dos jogos pertencem aos respectivos titulares.
+Este projeto não é afiliado às editoras dos jogos. Os títulos e marcas pertencem aos respectivos titulares.
 
 ## Diagnóstico
 
@@ -32,4 +32,4 @@ O site privado pode definir `window.GAME_ROM_PATHS` em um `roms.js` próprio e s
 
 ## Progresso e capas
 
-Cada jogo pode ser marcado como **Zerado** no card; a seção Zerados filtra a coleção. Esse estado é salvo no navegador via `localStorage`, portanto é específico do dispositivo e do navegador. A logo e as dezesseis capas ilustrativas em `assets/` são imagens originais geradas para esta interface; não são capas oficiais.
+Cada jogo pode ser marcado como **Zerado** no card; a seção Zerados filtra a coleção. Esse estado é salvo no navegador via `localStorage`, portanto é específico do dispositivo e do navegador. A logo e as capas ilustrativas em `assets/` são imagens originais geradas para esta interface; não são capas oficiais.
