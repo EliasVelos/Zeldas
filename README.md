@@ -17,3 +17,7 @@ Os jogos de GameCube e Wii aparecem apenas como itens de catálogo, pois esta ve
 A coleção lista as edições principais até 2006 e as versões distintas de Four Swords, A Link to the Past para GBA, Link’s Awakening DX e Twilight Princess em GameCube e Wii. Não inclui participações especiais, jogos licenciados fora da série principal ou versões posteriores.
 
 Este projeto não é afiliado à Nintendo. The Legend of Zelda e os títulos dos jogos pertencem aos respectivos titulares.
+
+## Diagnóstico
+
+O botão **Testar player NES** usa `tests/diagnostic.nes`, um cartucho original gerado por `tests/make_demo.py`, sem áudio ou conteúdo de Zelda. Ele verifica o carregamento do emulador e deve mostrar um padrão de listras. Isso não testa a compatibilidade de todos os jogos.
