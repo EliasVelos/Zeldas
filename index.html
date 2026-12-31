@@ -6,24 +6,26 @@
   <meta name="theme-color" content="#f6f7f9">
   <meta name="description" content="Uma biblioteca simples para organizar e jogar seus jogos.">
   <title>Biblioteca de Jogos</title>
+  <link rel="icon" href="assets/logo.png" type="image/png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="app-shell">
     <aside class="sidebar">
-      <a class="brand" href="#inicio" aria-label="Biblioteca, início"><span class="brand-icon">▦</span><span>Biblioteca<span class="brand-sub">Seus jogos em um só lugar</span></span></a>
+      <a class="brand" href="#inicio" aria-label="Biblioteca, início"><img class="brand-icon" src="assets/logo.png" alt="" width="38" height="38"><span>Biblioteca<span class="brand-sub">Seus jogos em um só lugar</span></span></a>
       <p class="sidebar-label">NAVEGAR</p>
       <nav aria-label="Navegação principal">
         <button class="nav active" data-view="all"><span class="nav-icon">▦</span><span>Todos os jogos</span></button>
         <button class="nav" data-view="ready"><span class="nav-icon">▶</span><span>Prontos para jogar</span></button>
         <button class="nav" data-view="favorites"><span class="nav-icon">♡</span><span>Favoritos</span></button>
+        <button class="nav" data-view="completed"><span class="nav-icon">✓</span><span>Zerados</span></button>
       </nav>
       <div class="sidebar-bottom"><span class="privacy-dot"></span><span>Biblioteca privada<small>Somente para você</small></span></div>
     </aside>
     <main id="inicio">
       <header class="topbar"><span>Minha biblioteca</span><span class="topbar-right">JOGOS & COLEÇÕES</span></header>
       <div class="content">
-        <section class="welcome"><div><p class="eyebrow">BEM-VINDO DE VOLTA</p><h1>Seus jogos, <span>seu espaço.</span></h1><p>Encontre seus títulos favoritos e continue de onde parou. Sua coleção pode crescer com você.</p><a href="#colecao" class="primary-link">Ver biblioteca</a></div><div class="welcome-visual" aria-hidden="true"><div class="visual-ring ring-one"></div><div class="visual-ring ring-two"></div><div class="visual-tile tile-one">◈</div><div class="visual-tile tile-two">✦</div><div class="visual-tile tile-three">●</div></div></section>
+        <section class="welcome"><div><p class="eyebrow">BEM-VINDO DE VOLTA</p><h1>Seus jogos, <span>seu espaço.</span></h1><p>Encontre seus títulos favoritos, acompanhe o que já zerou e continue de onde parou. Sua coleção pode crescer com você.</p><p class="progress-summary" id="completedCount" aria-live="polite"></p><a href="#colecao" class="primary-link">Ver biblioteca</a></div><div class="welcome-visual" aria-hidden="true"><div class="visual-ring ring-one"></div><div class="visual-ring ring-two"></div><div class="visual-tile tile-one">◈</div><div class="visual-tile tile-two">✦</div><div class="visual-tile tile-three">●</div></div></section>
         <section class="collection" id="colecao"><div class="section-heading"><div><p class="eyebrow">SUA COLEÇÃO</p><h2>Biblioteca de jogos</h2></div><span id="count" class="count"></span></div>
           <div class="toolbar"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Buscar jogos..." autocomplete="off"></label><select id="platform" aria-label="Filtrar por plataforma"><option value="all">Todas as plataformas</option></select><select id="sort" aria-label="Ordenar jogos"><option value="year">Mais antigos primeiro</option><option value="newest">Mais recentes primeiro</option><option value="title">Nome A–Z</option></select></div>
           <div class="cards" id="cards"></div><p class="empty" id="empty" hidden>Nenhum jogo encontrado nessa seleção.</p>

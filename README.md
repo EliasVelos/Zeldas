@@ -29,3 +29,7 @@ A versão publicada usa o Sites em modo privado. O código fonte principal perma
 ## Biblioteca privada
 
 O site privado pode definir `window.GAME_ROM_PATHS` em um `roms.js` próprio e servir arquivos pela pasta `roms/`. Esses arquivos não devem ser colocados neste repositório público. Os itens assim configurados exibem **Jogar agora**; os demais continuam aceitando seleção local de arquivos.
+
+## Progresso e capas
+
+Cada jogo pode ser marcado como **Zerado** no card; a seção Zerados filtra a coleção. Esse estado é salvo no navegador via `localStorage`, portanto é específico do dispositivo e do navegador. A logo e as dezesseis capas ilustrativas em `assets/` são imagens originais geradas para esta interface; não são capas oficiais.
