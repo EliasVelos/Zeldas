@@ -1,4 +1,4 @@
-# Arquivo Hyrule
+# Biblioteca de Jogos
 
 Biblioteca web independente dos jogos principais de **The Legend of Zelda** lançados de 1986 a 2006. Não inclui ROMs, BIOS, imagens oficiais ou áudio dos jogos.
 
@@ -28,4 +28,4 @@ A versão publicada usa o Sites em modo privado. O código fonte principal perma
 
 ## Biblioteca privada
 
-O site privado pode definir `window.HYRULE_ROM_PATHS` em um `roms.js` próprio e servir arquivos pela pasta `roms/`. Esses arquivos não devem ser colocados neste repositório público. Os itens assim configurados exibem **Jogar agora**; os demais continuam aceitando seleção local de arquivos.
+O site privado pode definir `window.GAME_ROM_PATHS` em um `roms.js` próprio e servir arquivos pela pasta `roms/`. Esses arquivos não devem ser colocados neste repositório público. Os itens assim configurados exibem **Jogar agora**; os demais continuam aceitando seleção local de arquivos.
